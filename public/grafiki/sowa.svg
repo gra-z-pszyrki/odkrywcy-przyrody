@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 163">
+  <title>Sowa</title>
+  <path d="M5 156q59-15 135-13m-33 2 24-12" fill="none" stroke="#573d33" stroke-width="9" stroke-linecap="round"/>
+  <path d="M6 154q58-13 132-13" fill="none" stroke="#936748" stroke-width="4" stroke-linecap="round"/>
+  <path d="M56 126 62 146l13-8 13 8 7-20" fill="#78503a" stroke="#5b3e31" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M75 62q34 0 45 31 10 40-45 44-55-4-45-44 11-31 45-31Z" fill="#986446" stroke="#62432f" stroke-width="4"/>
+  <path d="M52 93q23-19 46 0 11 29-23 40-34-11-23-40Z" fill="#ddad72"/>
+  <path d="M36 81q-13 9-11 28 3 12 20 17 10-14 4-28m65-17q13 9 11 28-3 12-20 17-10-14-4-28" fill="#8a593e" stroke="#62432f" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M22 18q20 4 33 12 20-8 40 0 13-8 33-12l-8 28q8 11 8 22-5 28-53 28T22 68q0-11 8-22Z" fill="#ab7650" stroke="#62432f" stroke-width="4" stroke-linejoin="round"/>
+  <g fill="#e8bd80" stroke="#8b583e" stroke-width="3"><circle cx="53" cy="61" r="21"/><circle cx="97" cy="61" r="21"/></g>
+  <g fill="#ffd46a"><circle cx="54" cy="62" r="12"/><circle cx="96" cy="62" r="12"/></g>
+  <g fill="#342a28"><circle cx="54" cy="62" r="7"/><circle cx="96" cy="62" r="7"/></g>
+  <g fill="#fff2cb"><circle cx="56" cy="59" r="2"/><circle cx="98" cy="59" r="2"/></g>
+  <path d="M68 74q7-7 14 0l-7 12Z" fill="#e8a148" stroke="#9c6534" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="m62 104 5 4 5-4m8 0 5 4 5-4m-19 11 5 4 5-4" fill="none" stroke="#b57f57" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M54 137q6-10 13-2m16 0q7-8 13 2" fill="none" stroke="#db9f59" stroke-width="5" stroke-linecap="round"/>
+</svg>

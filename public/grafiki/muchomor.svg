@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140">
+  <title>Muchomor czerwony</title>
+  <ellipse cx="70" cy="124" rx="58" ry="8" fill="#4c9434" opacity=".27"/>
+  <path d="M55 75q8 19-4 44 14 11 36 2-12-27-4-46Z" fill="#fff0ca" stroke="#b08b60" stroke-width="3.5"/>
+  <path d="M56 96q17 8 29 0" fill="none" stroke="#d5aa7d" stroke-width="5" stroke-linecap="round"/>
+  <path d="M12 73q7-14 56-13 48 0 61 12 3 19-59 19-56 0-58-18Z" fill="#ddb78e" stroke="#a56c4c" stroke-width="3"/>
+  <path d="M12 72C17 43 41 16 70 15c30 0 55 27 59 57Q77 84 12 72Z" fill="#d84e3a" stroke="#99392d" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M24 64C32 42 48 27 66 25" fill="none" stroke="#ef7653" stroke-width="6" stroke-linecap="round"/>
+  <g fill="#fff4d8"><ellipse cx="66" cy="31" rx="8" ry="5"/><ellipse cx="93" cy="43" rx="9" ry="6"/><ellipse cx="43" cy="48" rx="7" ry="5"/><ellipse cx="69" cy="59" rx="10" ry="6"/><ellipse cx="110" cy="63" rx="6" ry="4"/><ellipse cx="27" cy="65" rx="4" ry="3"/></g>
+  <path d="m25 122-4-11m9 10 5-9m73 11 4-11m4 10 8-7" fill="none" stroke="#4f9e39" stroke-width="3" stroke-linecap="round"/>
+</svg>
