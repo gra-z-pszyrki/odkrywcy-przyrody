@@ -32,14 +32,14 @@
    Szerokość jest ograniczona też wysokością okna, żeby całość mieściła się na ekranie. */
 .plansza {
   position: relative;
-  width: min(100%, 1200px, calc((100vh - 120px) * 16 / 9));
+  width: min(90vw, calc((100vh - 120px) * 16 / 9));
+  max-width: 90vw;
   min-width: 640px;
   aspect-ratio: 16 / 9;
   margin: 0 auto;
   overflow: hidden;
   border: 6px solid var(--kora);
   border-radius: 24px;
-  /* Tymczasowe tło: niebo i trawa. */
   background-image: linear-gradient(#a9dcf5 0 55%, #7fbf5f 55% 100%);
   background-position: center;
   background-size: cover;
