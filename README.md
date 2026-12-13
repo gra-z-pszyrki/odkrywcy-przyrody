@@ -1,37 +1,26 @@
 # Odkrywcy Przyrody
 
-Gra przeglądarkowa dla uczniów szkoły podstawowej. Na planszy lasu będzie można odkrywać ciekawostki przyrodnicze i uruchamiać zadania.
+Robimy w czwórkę grę o lesie dla dzieci z podstawówki. Chcemy, żeby dzieci same szukały zwierząt na polanie. Na przykład za dnia na dębie można wypatrzyć dzięcioła, a kiedy przełączy się planszę na noc, na gałęzi siedzi sowa.
 
-## Uruchomienie na komputerze
+Na razie można wejść do lasu, poklikać w różne miejsca i poczytać ciekawostki. Warto też zajrzeć pod kamień w prawym dolnym rogu.
 
-1. Zainstaluj [Node.js w wersji LTS](https://nodejs.org/en/download).
-2. Otwórz terminal w katalogu `odkrywcy-przyrody`, obok pliku `package.json`.
-3. Uruchom poniższe polecenia. Pierwsze instaluje zależności, drugie włącza lokalny serwer.
+W menu są już opisy trzech minigier. Najpierw zajmiemy się sprzątaniem polany i segregowaniem śmieci. Później chcemy dodać dopasowywanie liści do drzew i labirynt, w którym trzeba będzie pomóc kretowi wrócić do domu.
 
-   ```sh
-   npm ci
-   npm run dev
-   ```
+## Jak odpalić grę u siebie?
 
-4. Otwórz [localhost:3000](http://localhost:3000) w przeglądarce. Aby zatrzymać serwer, wciśnij `Ctrl+C` w terminalu.
+Potrzebujesz [Node.js w wersji LTS](https://nodejs.org/en/download). Otwórz terminal w folderze z plikiem `package.json` i wpisz po kolei
 
-W PowerShellu, jeśli uruchamianie `npm` jest zablokowane przez ustawienia skryptów, wpisz `npm.cmd ci` i `npm.cmd run dev`.
+```sh
+npm ci
+npm run dev
+```
 
-## Grudzień 2026
+Otwórz [localhost:3000](http://localhost:3000). Przy kolejnym uruchomieniu wystarczy `npm run dev`. Serwer wyłączysz przez `Ctrl+C`.
 
-Menu i robocza plansza lasu korzystają z ilustracji SVG. Strony segregacji śmieci, drzew i liści oraz tuneli kreta zapowiadają zadania. Na styczeń przewidziano działający ekran główny z klikaniem obiektów i ciekawostkami, a na luty rozpoczęcie segregacji śmieci.
+Jeśli PowerShell blokuje skrypty, użyj `npm.cmd ci` i `npm.cmd run dev`.
 
-## Grafiki i plansza
+## Gdzie co jest?
 
-- Pliki ilustracji umieść w `public/grafiki/`.
-- W `src/data/las.js` wpisz ich ścieżki od `/grafiki/`, np. `/grafiki/drzewo.svg`. W `GRAFIKI` są pola na ilustrację menu i oba tła lasu. Każdy element w `OBIEKTY` ma własne pole `grafika`.
-- Plansza ma proporcje 16:9. Pola `x` i `y` określają położenie lewego górnego rogu elementu, a `szer` i `wys` jego rozmiar. Wszystkie wartości są procentami rozmiaru planszy.
+Grafiki trzymamy w `public/grafiki`, a ciekawostki i położenie obiektów w `src/data/las.js`. Jeśli chcesz np. przesunąć wiewiórkę w lewo, znajdź ją w tym pliku i zmniejsz wartość `x`. Pozycje i rozmiary podajemy w procentach, żeby zwierzęta trafiały w te same miejsca na różnych ekranach.
 
-## Współpraca na GitHubie
-
-1. W [GitHub Desktop](https://desktop.github.com/) otwórz lokalny katalog przez **File → Add local repository**. Jeśli dopiero pobierasz projekt, wybierz **File → Clone repository** i podaj adres [repozytorium zespołu](https://github.com/gra-z-pszyrki/odkrywcy-przyrody).
-2. Zsynchronizuj `main` przez **Fetch origin**, a jeśli pojawi się **Pull origin**, kliknij też ten przycisk. Przed rozpoczęciem dalszych zmian utwórz własną gałąź przez **Current branch → New branch**.
-3. W **Changes** wpisz krótki opis zmian i kliknij **Commit to …**. Kliknij **Publish branch**, aby wysłać nową gałąź na GitHuba. Przy kolejnych commitach użyj **Push origin**.
-4. Kliknij **Create Pull Request** i wybierz `main` jako gałąź docelową. Zespół może wtedy przejrzeć zmiany i je połączyć.
-
-[Instrukcja pracy z gałęziami i zmianami](https://docs.github.com/en/desktop/making-changes-in-a-branch/managing-branches-in-github-desktop)
+Menu jest w `src/app/page.js`. W folderze `src/components` są dwa główne pliki. `PlanszaLasu.js` odpowiada za to, co się dzieje po kliknięciu na polanie, a `Ksiazka.js` wyświetla ciekawostki i pozwala przewracać strony.
