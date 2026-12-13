@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300" width="500" height="300" role="img"><title>Worek z rozsypanymi śmieciami - element interaktywny</title><ellipse cx="263" cy="269" rx="229" ry="23" fill="#578b38" opacity=".24"/>
+<!-- bag -->
+<path d="M217 88Q259 49 325 65Q398 68 432 121L461 218Q452 250 406 250L249 241Q224 221 215 192Q183 139 217 88Z" fill="#42454d" stroke="#292c33" stroke-width="7"/>
+<path d="M276 88Q285 33 322 23Q341 49 364 28Q367 64 398 75L348 104Z" fill="#4b4d55" stroke="#292c33" stroke-width="6"/>
+<path d="M273 90Q230 103 199 155Q187 207 225 238L272 222Q245 179 279 147Q304 111 351 109Z" fill="#272b31" stroke="#1e2227" stroke-width="7"/>
+<path d="M329 98Q388 98 425 180" fill="none" stroke="#777982" stroke-width="12" opacity=".5" stroke-linecap="round"/>
+<!-- paper -->
+<path d="M63 218L135 180L187 218L140 263L83 251Z" fill="#f2e5c7" stroke="#bcaa88" stroke-width="5"/><path d="M101 214l42 17M117 200l9 45" stroke="#c6ae8d" stroke-width="4"/>
+<!-- can -->
+<g transform="translate(180 191) rotate(-21)"><rect width="86" height="65" rx="14" fill="#e64d41" stroke="#a83130" stroke-width="5"/><path d="M10 15h67v24H10Z" fill="#ffd9b6" opacity=".65"/><ellipse cx="83" cy="32" rx="13" ry="32" fill="#b8c4c7" stroke="#6d7378" stroke-width="5"/><ellipse cx="84" cy="32" rx="6" ry="19" fill="#68747b"/></g>
+<!-- bottle -->
+<g transform="translate(32 137) rotate(16)"><path d="M0 55Q5 26 25 26H39V12H66V26H80Q98 29 103 54V86Q98 110 75 109H26Q5 106 0 84Z" fill="#95d9f3" stroke="#3d91c0" stroke-width="5"/><rect x="42" y="0" width="22" height="16" rx="4" fill="#2776b8"/><path d="M26 40h42M24 93h58" stroke="#e7faff" stroke-width="7" opacity=".6"/></g>
+<!-- candy wrapper -->
+<path d="M318 246l19-22l60-5l20 22l-17 21l-61 5Z" fill="#f6b82c" stroke="#c98221" stroke-width="5"/><path d="M344 237h49" stroke="#fce48a" stroke-width="7"/>
+<!-- small paper -->
+<path d="M434 252l24-21l20 13l-13 25Z" fill="#ece2cf" stroke="#c6b8a0" stroke-width="4"/></svg>

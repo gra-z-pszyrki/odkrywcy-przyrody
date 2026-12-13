@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 680" width="460" height="680" role="img"><title>Drzewo liściaste - element interaktywny</title><ellipse cx="240" cy="638" rx="184" ry="24" fill="#4c9434" opacity=".27"/>
+<path d="M181 337Q200 420 190 531Q180 586 105 637Q151 646 211 610Q218 640 245 654Q267 622 277 608Q326 643 371 634Q302 592 287 534Q271 425 299 338Z" fill="#ad6a31" stroke="#7c491f" stroke-width="7" stroke-linejoin="round"/>
+<path d="M218 575Q222 470 225 354L252 354Q251 460 255 574" fill="none" stroke="#d58a43" stroke-width="24" opacity=".68" stroke-linecap="round"/>
+<path d="M223 414Q166 319 97 269M272 417Q312 318 383 268M248 356Q260 235 280 168" fill="none" stroke="#98582b" stroke-width="34" stroke-linecap="round"/>
+<g fill="#3d8536" stroke="#2f7733" stroke-width="5"><circle cx="120" cy="205" r="97"/><circle cx="196" cy="127" r="100"/><circle cx="300" cy="121" r="105"/><circle cx="368" cy="214" r="87"/><circle cx="241" cy="223" r="133"/><circle cx="90" cy="289" r="64"/><circle cx="376" cy="296" r="60"/></g>
+<g fill="#72b83d"><circle cx="125" cy="179" r="82"/><circle cx="211" cy="101" r="85"/><circle cx="302" cy="103" r="84"/><circle cx="359" cy="215" r="69"/><circle cx="212" cy="228" r="97"/></g>
+<g fill="#a1d54c" opacity=".88"><circle cx="143" cy="136" r="42"/><circle cx="252" cy="71" r="49"/><circle cx="341" cy="160" r="39"/><circle cx="186" cy="212" r="39"/></g>
+<g fill="#b0dd58" stroke="#659a39" stroke-width="2"><path d="M86 281Q112 249 130 258Q118 286 86 281Z"/><path d="M320 272Q344 233 365 242Q354 271 320 272Z"/><path d="M197 168Q213 135 239 148Q225 171 197 168Z"/></g>
+<g fill="none" stroke="#8b532c" stroke-width="5" stroke-linecap="round"><path d="M231 470q21 11 3 34q-16 14-21-3q-6-18 18-31Z"/><path d="M255 544q-10 9-7 22"/></g></svg>

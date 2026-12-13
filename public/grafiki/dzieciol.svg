@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 155">
+  <title>Dzięcioł</title>
+  <path d="M92 137q-7-10-19-9 12-14 3-27l-17-2q-15 18-21 45 9 1 17-11l-2 12q14-3 20-12Z" fill="#373943" stroke="#29363a" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M60 71q-28 14-17 41 8 19 34 9 21-7 19-46Z" fill="#e9dec0" stroke="#374249" stroke-width="4"/>
+  <path d="M49 103q12 11 31 11-7 11-21 10-10-7-10-21Z" fill="#c94c46"/>
+  <path d="M60 66q10-11 21 3-4 12-9 27-9 21-31 13 0-23 19-43Z" fill="#4a5058" stroke="#333940" stroke-width="3.5"/>
+  <path d="M54 82q13-8 22-4-10 15-26 19Z" fill="#f3e7c9"/>
+  <path d="M55 56q-1-24 19-35 22-10 34 11l-1 32q-12 17-34 12-16-2-18-20Z" fill="#414750" stroke="#333940" stroke-width="4"/>
+  <path d="M58 41q9-22 26-23 15-1 21 12-27-6-44 17Z" fill="#db5545"/>
+  <path d="M73 53q12-14 27-12l5 8-4 13q-16 13-27 4Z" fill="#fff0d3"/>
+  <path d="m105 43 21 2-19 10Z" fill="#9e9c8b" stroke="#514e48" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="95" cy="48" r="4" fill="#282d35"/><circle cx="96" cy="47" r="1.2" fill="#fff5da"/>
+  <path d="M84 94q13-8 20-4m-21 18q13-7 22-3" fill="none" stroke="#815f46" stroke-width="4" stroke-linecap="round"/>
+</svg>

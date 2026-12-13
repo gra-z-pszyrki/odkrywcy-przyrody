@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 110">
+  <title>Kamień</title>
+  <ellipse cx="85" cy="94" rx="74" ry="10" fill="#4c9434" opacity=".27"/>
+  <path d="M17 81 30 49 67 22 107 19 139 39 155 79Q153 96 87 97 23 98 17 81Z" fill="#858998" stroke="#505767" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m31 53 38-27 37-3 30 19-25 16-49 10Z" fill="#b9bec5"/>
+  <path d="m22 80 38-12 51-10 34-18 10 39Q151 94 87 95 35 95 22 80Z" fill="#697382" opacity=".75"/>
+  <path d="M44 59 69 40l23-3" fill="none" stroke="#d7dce0" stroke-width="5" stroke-linecap="round"/>
+  <path d="M30 82q13-8 22-4m63 5q11-10 22-6" fill="none" stroke="#7ea24e" stroke-width="6" stroke-linecap="round"/>
+</svg>

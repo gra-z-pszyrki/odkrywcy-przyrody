@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 110">
+  <title>Dżdżownica</title>
+  <ellipse cx="85" cy="85" rx="70" ry="14" fill="#9d6837" opacity=".55"/>
+  <path d="M29 79c15 14 29-19 48-15 17 4 25 25 43 12 9-6 7-25 18-33" fill="none" stroke="#914c49" stroke-width="21" stroke-linecap="round"/>
+  <path d="M29 79c15 14 29-19 48-15 17 4 25 25 43 12 9-6 7-25 18-33" fill="none" stroke="#e58e7a" stroke-width="15" stroke-linecap="round"/>
+  <path d="m43 74 7 11m6-23 8 12m12-17-2 14m13-10-6 12m17-4-7 11m21-6 2 10m8-16 9 4m-6-15 10 3" fill="none" stroke="#b65e57" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M130 42q4-7 11-5" fill="none" stroke="#f8b4a0" stroke-width="3" stroke-linecap="round"/>
+</svg>
